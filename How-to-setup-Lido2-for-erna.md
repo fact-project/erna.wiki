@@ -1,4 +1,6 @@
-Lido2 seems to have no libdrmaa.so installed. Thus, you have to compile it yourself and store it in you home:
+The Linux-HPC-Cluster at TU Dortmund (LiDO2, https://www.itmc.tu-dortmund.de/cms/de/dienste/hochleistungsrechnen/lido2/index.html) is a PBS/Torque Cluster with 2000 cores.
+ 
+Lido2 seems to have no libdrmaa.so installed. Thus, you have to compile it yourself and store it in your home:
 
 1. download drmaa e.g. https://sourceforge.net/projects/pbspro-drmaa/
 
