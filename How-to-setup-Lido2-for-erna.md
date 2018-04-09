@@ -29,4 +29,4 @@ _The common large filesystem on lido2 is mounted at /data_
 4. download and install gridmap via pip
 5. download and install erna via pip 
 
-**Attention: The bash environments on lido might be a bit weired since there is a `.profile`, a `.bash_profile` and a `.bashrc`. It seemed to me that you need to set up you environment in the `.profile`, meaning loading modules, choosing the right python version. **
+**Attention: The bash environments on lido might be a bit weired since there is a `.profile`, a `.bash_profile` and a `.bashrc`.** It seemed to me that you need to set up you environment in the `.profile`, meaning loading modules, choosing the right python version.
